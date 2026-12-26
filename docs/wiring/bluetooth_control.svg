@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 760" font-family="Arial, Helvetica, sans-serif">
+<rect width="1500" height="760" fill="#ffffff"/>
+<text x="40" y="48" font-size="26" font-weight="bold" fill="#222">Build 3: Bluetooth control</text>
+<polyline points="740,220 1000,220" fill="none" stroke="#1d6fd1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="740,266 1000,266" fill="none" stroke="#7a7f87" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="740,312 1000,312" fill="none" stroke="#7a7f87" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="740,358 1000,358" fill="none" stroke="#7a7f87" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="740,404 1000,404" fill="none" stroke="#7a7f87" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="740,450 1000,450" fill="none" stroke="#1d6fd1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1190,220 1300,220" fill="none" stroke="#d62828" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1190,270 1300,270" fill="none" stroke="#222222" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1190,380 1300,380" fill="none" stroke="#d62828" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1190,430 1300,430" fill="none" stroke="#222222" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="90,610 1030,610 1030,520" fill="none" stroke="#d62828" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="50,660 1300,660" fill="none" stroke="#222222" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="610,520 610,610" fill="none" stroke="#d62828" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="690,520 690,660" fill="none" stroke="#222222" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1095,520 1095,660" fill="none" stroke="#222222" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1160,520 1160,580 1300,580" fill="none" stroke="#d62828" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="150,385 90,385 90,610" fill="none" stroke="#d62828" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="150,412 50,412 50,660" fill="none" stroke="#222222" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="350,310 560,310" fill="none" stroke="#e8710a" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="350,360 560,360" fill="none" stroke="#e8710a" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="410,360 410,660" fill="none" stroke="#222222" stroke-width="3" stroke-linejoin="round"/>
+<rect x="560" y="130" width="180" height="390" rx="8" fill="#cfe8ea" stroke="#333" stroke-width="1.5"/>
+<text x="650.0" y="160" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Arduino Nano</text>
+<text x="650.0" y="180" font-size="13" text-anchor="middle" fill="#444">ATmega328P</text>
+<rect x="1000" y="130" width="190" height="390" rx="8" fill="#f6d5d2" stroke="#333" stroke-width="1.5"/>
+<text x="1095.0" y="160" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">L298N</text>
+<text x="1095.0" y="180" font-size="13" text-anchor="middle" fill="#444">motor driver</text>
+<text x="730" y="225" font-size="15" text-anchor="end" fill="#222">D9</text>
+<text x="1010" y="225" font-size="15" text-anchor="start" fill="#222">ENA</text>
+<text x="730" y="271" font-size="15" text-anchor="end" fill="#222">D4</text>
+<text x="1010" y="271" font-size="15" text-anchor="start" fill="#222">IN1</text>
+<text x="730" y="317" font-size="15" text-anchor="end" fill="#222">D5</text>
+<text x="1010" y="317" font-size="15" text-anchor="start" fill="#222">IN2</text>
+<text x="730" y="363" font-size="15" text-anchor="end" fill="#222">D7</text>
+<text x="1010" y="363" font-size="15" text-anchor="start" fill="#222">IN3</text>
+<text x="730" y="409" font-size="15" text-anchor="end" fill="#222">D8</text>
+<text x="1010" y="409" font-size="15" text-anchor="start" fill="#222">IN4</text>
+<text x="730" y="455" font-size="15" text-anchor="end" fill="#222">D10</text>
+<text x="1010" y="455" font-size="15" text-anchor="start" fill="#222">ENB</text>
+<text x="870" y="205" font-size="13" text-anchor="middle" fill="#444">remove the ENA and ENB jumpers</text>
+<rect x="1300" y="205" width="150" height="80" rx="8" fill="#ffe9b0" stroke="#333" stroke-width="1.5"/>
+<text x="1375.0" y="242" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Left motor</text>
+<text x="1375.0" y="262" font-size="13" text-anchor="middle" fill="#444">channel A</text>
+<text x="1180" y="225" font-size="15" text-anchor="end" fill="#222">OUT1</text>
+<text x="1180" y="275" font-size="15" text-anchor="end" fill="#222">OUT2</text>
+<rect x="1300" y="365" width="150" height="80" rx="8" fill="#ffe9b0" stroke="#333" stroke-width="1.5"/>
+<text x="1375.0" y="402" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Right motor</text>
+<text x="1375.0" y="422" font-size="13" text-anchor="middle" fill="#444">channel B</text>
+<text x="1180" y="385" font-size="15" text-anchor="end" fill="#222">OUT3</text>
+<text x="1180" y="435" font-size="15" text-anchor="end" fill="#222">OUT4</text>
+<circle cx="610" cy="610" r="5" fill="#d62828"/>
+<circle cx="690" cy="660" r="5" fill="#222222"/>
+<circle cx="1095" cy="660" r="5" fill="#222222"/>
+<text x="610" y="508" font-size="15" text-anchor="middle" fill="#222">5V</text>
+<text x="690" y="508" font-size="15" text-anchor="middle" fill="#222">GND</text>
+<text x="1030" y="508" font-size="15" text-anchor="middle" fill="#222">5V</text>
+<text x="1095" y="508" font-size="15" text-anchor="middle" fill="#222">GND</text>
+<text x="1160" y="508" font-size="15" text-anchor="middle" fill="#222">12V</text>
+<text x="850" y="600" font-size="14" text-anchor="middle" fill="#d62828">5V rail</text>
+<text x="850" y="682" font-size="14" text-anchor="middle" fill="#222">GND rail (common ground)</text>
+<rect x="1300" y="555" width="150" height="130" rx="8" fill="#dcd6f2" stroke="#333" stroke-width="1.5"/>
+<text x="1375.0" y="620" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Battery</text>
+<text x="1375.0" y="640" font-size="13" text-anchor="middle" fill="#444">7.4 V</text>
+<text x="1312" y="586" font-size="20" text-anchor="start" fill="#222" font-weight="bold">+</text>
+<text x="1312" y="666" font-size="20" text-anchor="start" fill="#222" font-weight="bold">−</text>
+<rect x="1205" y="566" width="60" height="28" rx="8" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="1235" y="585" font-size="13" text-anchor="middle" fill="#222">switch</text>
+<text x="40" y="730" font-size="13" text-anchor="start" fill="#444">Schematic, not to scale: pins are grouped by function, not physical position. A dot marks a joined wire; crossings without a dot are not connected.</text>
+<rect x="150" y="230" width="200" height="200" rx="8" fill="#d8f0d3" stroke="#333" stroke-width="1.5"/>
+<text x="250.0" y="258" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">HC-05</text>
+<text x="250.0" y="278" font-size="13" text-anchor="middle" fill="#444">Bluetooth module</text>
+<text x="160" y="390" font-size="14" text-anchor="start" fill="#222">VCC</text>
+<text x="160" y="417" font-size="14" text-anchor="start" fill="#222">GND</text>
+<text x="340" y="315" font-size="14" text-anchor="end" fill="#222">TXD</text>
+<text x="570" y="315" font-size="15" text-anchor="start" fill="#222">D2</text>
+<text x="340" y="365" font-size="14" text-anchor="end" fill="#222">RXD</text>
+<text x="570" y="365" font-size="15" text-anchor="start" fill="#222">D3</text>
+<circle cx="410" cy="360" r="5" fill="#e8710a"/>
+<circle cx="410" cy="660" r="5" fill="#222222"/>
+<rect x="457.0" y="352.0" width="46" height="16" fill="#f3dfb8" stroke="#333" stroke-width="1.5"/>
+<text x="480" y="346" font-size="13" text-anchor="middle" fill="#222">1 kΩ</text>
+<rect x="402.0" y="447.0" width="16" height="46" fill="#f3dfb8" stroke="#333" stroke-width="1.5"/>
+<text x="424" y="475" font-size="13" text-anchor="start" fill="#222">2 kΩ</text>
+<text x="424" y="495" font-size="12" text-anchor="start" fill="#444">5 V to 3.3 V divider</text>
+</svg>
